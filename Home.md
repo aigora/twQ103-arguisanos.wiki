@@ -32,4 +32,8 @@ Entre las distintas finalidades por las que se han empleado funciones en el prog
 
 En lo que se refiere a ficheros, se han utilizado principalmente para agrupar todos los platos disponibles junto con características correspondientes a ellos. Además también se ha podido incluir o modificar las recetas mediante uso de ficheros o, por ejemplo, utilizando un fichero que agrupe las cuentas creadas para el proyecto.
 
+### **Diagrama de flujo del proyecto:**
+
+[Diagrama de flujo](https://github.com/aigora/twQ103-arguisanos/blob/master/images/DiagramadeFlujo.Arguisanos.png)
+
 

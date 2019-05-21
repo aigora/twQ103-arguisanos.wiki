@@ -1,4 +1,4 @@
-
+![Logo Arguisanos](https://github.com/aigora/twQ103-arguisanos/blob/master/images/DiagramadeFlujo.Arguisanos.png)
 # PROYECTO **ARGUISANOS**
 
 _Arguisanos_ es un proyecto creado para hacer más fácil la labor de llevar una dieta saludable, equilibrada y variada en una dia a dia cada vez mas ajetreado. Este asesor de menús te ayudará a organizar tu dieta semanalmente, evitando que caigas en la tentación de alimentarte de platos precocinados y comida basura, que se han demostrado que pueden agravar la salud. 
